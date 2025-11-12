@@ -1,0 +1,101 @@
+patient_id,age,tumor_size,lymph_nodes,stage,estrogen_status,progesterone_status,HER2_status,treatment,prognosis
+1,63,4.5,5,IV,Negative,Positive,Positive,Chemotherapy,Moderate
+2,76,6.8,0,II,Negative,Negative,Positive,Hormone Therapy,Good
+3,53,4.6,8,II,Negative,Negative,Positive,Chemotherapy,Good
+4,39,2.7,5,II,Positive,Positive,Positive,Hormone Therapy,Moderate
+5,67,2.8,2,IV,Negative,Negative,Positive,Hormone Therapy,Moderate
+6,32,2.0,3,I,Negative,Positive,Negative,Surgery + Chemotherapy,Poor
+7,45,1.1,3,II,Negative,Positive,Negative,Surgery,Poor
+8,63,3.5,2,I,Positive,Positive,Negative,Hormone Therapy,Moderate
+9,43,3.4,9,I,Negative,Positive,Negative,Radiation,Poor
+10,47,2.8,2,II,Negative,Positive,Positive,Surgery + Hormone,Moderate
+11,35,1.1,2,II,Positive,Positive,Positive,Surgery,Moderate
+12,35,2.2,3,II,Negative,Positive,Positive,Surgery,Moderate
+13,48,5.3,6,III,Negative,Negative,Negative,Surgery,Good
+14,77,5.7,3,IV,Positive,Positive,Negative,Surgery + Chemotherapy,Moderate
+15,60,4.6,8,I,Negative,Positive,Positive,Hormone Therapy,Moderate
+16,64,6.6,0,I,Positive,Negative,Positive,Surgery + Chemotherapy,Good
+17,48,4.9,7,II,Positive,Negative,Negative,Hormone Therapy,Poor
+18,27,6.5,6,II,Negative,Negative,Negative,Surgery + Chemotherapy,Good
+19,46,6.1,1,I,Negative,Positive,Positive,Surgery + Chemotherapy,Moderate
+20,77,3.7,7,I,Negative,Negative,Positive,Surgery + Hormone,Moderate
+21,26,1.6,0,II,Negative,Positive,Negative,Radiation,Moderate
+22,48,3.2,8,III,Positive,Positive,Positive,Surgery + Chemotherapy,Good
+23,68,5.0,8,I,Negative,Positive,Positive,Surgery + Hormone,Poor
+24,54,5.0,1,III,Positive,Positive,Positive,Chemotherapy,Moderate
+25,62,4.5,6,II,Negative,Negative,Negative,Radiation,Good
+26,26,2.6,9,I,Negative,Negative,Negative,Surgery + Chemotherapy,Good
+27,45,4.4,2,II,Negative,Positive,Negative,Surgery,Moderate
+28,57,3.3,6,I,Positive,Positive,Negative,Chemotherapy,Good
+29,36,6.8,9,II,Negative,Positive,Negative,Chemotherapy,Good
+30,46,6.1,8,I,Negative,Negative,Negative,Surgery + Hormone,Moderate
+31,68,5.3,3,I,Negative,Positive,Negative,Chemotherapy,Good
+32,49,2.4,0,II,Negative,Positive,Positive,Radiation,Moderate
+33,73,2.5,1,I,Positive,Negative,Positive,Surgery + Chemotherapy,Good
+34,51,1.2,0,I,Negative,Negative,Positive,Surgery + Chemotherapy,Moderate
+35,66,5.3,4,II,Positive,Positive,Positive,Surgery,Good
+36,52,1.7,4,I,Positive,Negative,Positive,Surgery + Hormone,Moderate
+37,40,3.6,6,III,Positive,Negative,Positive,Surgery,Good
+38,39,2.2,8,I,Positive,Positive,Positive,Chemotherapy,Moderate
+39,71,6.4,8,II,Positive,Negative,Negative,Surgery,Good
+40,75,3.9,2,II,Positive,Positive,Negative,Radiation,Poor
+41,68,4.4,2,II,Negative,Negative,Positive,Surgery + Chemotherapy,Moderate
+42,79,5.2,2,II,Positive,Positive,Positive,Chemotherapy,Poor
+43,76,1.8,3,I,Positive,Positive,Negative,Surgery,Moderate
+44,27,4.6,7,IV,Positive,Positive,Positive,Surgery + Hormone,Good
+45,61,4.2,5,III,Negative,Negative,Positive,Radiation,Poor
+46,75,2.2,7,III,Negative,Positive,Negative,Radiation,Good
+47,31,6.7,0,I,Positive,Negative,Positive,Surgery,Good
+48,45,4.6,7,I,Negative,Positive,Negative,Surgery + Chemotherapy,Good
+49,33,5.2,3,II,Positive,Positive,Positive,Surgery,Moderate
+50,63,6.3,0,II,Positive,Negative,Negative,Chemotherapy,Moderate
+51,42,4.7,7,II,Negative,Positive,Negative,Surgery,Good
+52,28,2.8,3,III,Positive,Positive,Negative,Radiation,Poor
+53,49,1.6,5,I,Negative,Negative,Positive,Surgery,Good
+54,38,3.7,7,IV,Negative,Positive,Negative,Surgery + Chemotherapy,Good
+55,74,2.3,3,II,Positive,Positive,Positive,Surgery + Hormone,Good
+56,33,3.5,2,III,Positive,Positive,Positive,Hormone Therapy,Good
+57,50,6.3,8,I,Negative,Positive,Positive,Surgery,Good
+58,77,2.9,2,II,Positive,Negative,Positive,Surgery + Chemotherapy,Moderate
+59,26,1.7,8,II,Positive,Negative,Negative,Surgery + Chemotherapy,Moderate
+60,44,3.1,1,I,Positive,Positive,Negative,Surgery + Hormone,Good
+61,52,6.4,1,I,Negative,Negative,Positive,Radiation,Good
+62,71,2.6,1,IV,Negative,Positive,Positive,Surgery + Chemotherapy,Good
+63,31,4.9,5,III,Positive,Negative,Negative,Surgery + Chemotherapy,Poor
+64,68,1.0,2,I,Negative,Positive,Positive,Surgery + Chemotherapy,Good
+65,32,3.1,8,II,Negative,Positive,Negative,Surgery + Chemotherapy,Moderate
+66,71,2.8,3,II,Negative,Positive,Positive,Chemotherapy,Poor
+67,59,2.0,0,III,Negative,Positive,Positive,Chemotherapy,Moderate
+68,38,4.2,3,I,Negative,Positive,Negative,Radiation,Poor
+69,41,3.9,0,I,Positive,Positive,Positive,Surgery,Good
+70,60,5.2,4,I,Positive,Negative,Negative,Surgery + Chemotherapy,Moderate
+71,74,2.6,3,II,Positive,Positive,Positive,Surgery + Hormone,Moderate
+72,64,2.5,7,II,Negative,Negative,Positive,Surgery,Moderate
+73,28,2.0,7,I,Negative,Positive,Positive,Surgery + Hormone,Good
+74,26,2.3,6,IV,Positive,Negative,Negative,Surgery,Good
+75,30,4.3,2,II,Negative,Negative,Positive,Radiation,Good
+76,78,3.4,0,I,Positive,Negative,Positive,Surgery + Chemotherapy,Moderate
+77,66,1.4,0,I,Positive,Positive,Positive,Surgery + Chemotherapy,Poor
+78,28,2.5,2,I,Positive,Positive,Positive,Hormone Therapy,Moderate
+79,78,2.5,5,IV,Negative,Negative,Negative,Surgery + Hormone,Good
+80,53,5.2,6,II,Negative,Positive,Negative,Surgery,Poor
+81,42,5.3,5,II,Positive,Negative,Positive,Surgery,Good
+82,50,1.9,5,II,Positive,Positive,Negative,Chemotherapy,Good
+83,68,7.0,5,II,Positive,Negative,Positive,Hormone Therapy,Good
+84,58,2.6,2,III,Positive,Negative,Positive,Chemotherapy,Moderate
+85,34,6.9,5,I,Negative,Positive,Positive,Chemotherapy,Good
+86,60,3.5,7,II,Negative,Negative,Negative,Chemotherapy,Moderate
+87,38,1.2,1,I,Positive,Positive,Negative,Surgery + Hormone,Poor
+88,55,3.1,4,I,Positive,Negative,Negative,Surgery + Hormone,Good
+89,72,4.8,0,II,Negative,Negative,Negative,Radiation,Moderate
+90,39,5.1,0,I,Negative,Positive,Negative,Radiation,Good
+91,32,4.2,4,I,Positive,Positive,Negative,Chemotherapy,Good
+92,38,3.7,2,II,Positive,Positive,Negative,Hormone Therapy,Good
+93,47,4.3,3,IV,Positive,Negative,Negative,Surgery,Good
+94,64,4.6,2,I,Negative,Positive,Negative,Surgery + Hormone,Moderate
+95,45,1.5,0,I,Negative,Negative,Positive,Hormone Therapy,Good
+96,40,3.2,0,III,Negative,Negative,Negative,Surgery + Chemotherapy,Moderate
+97,69,2.5,4,III,Positive,Positive,Negative,Surgery + Hormone,Moderate
+98,42,5.8,5,II,Positive,Positive,Negative,Surgery + Hormone,Moderate
+99,71,3.8,2,II,Negative,Negative,Negative,Radiation,Moderate
+100,77,6.9,8,II,Negative,Negative,Negative,Surgery,Moderate
